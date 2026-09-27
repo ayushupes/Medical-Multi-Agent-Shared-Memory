@@ -1,0 +1,43 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# ChromaDB
+chroma_db/
+
+# FAISS
+*.index
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Ignore datasets
+# Ignore only large CSV files
+data/patients.csv
+data/conditions.csv
+data/allergies.csv
+
+# Ignore virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Keep README inside data folder
+!data/README.md
