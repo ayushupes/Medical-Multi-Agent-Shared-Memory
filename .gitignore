@@ -1,43 +1,66 @@
+# =========================
 # Virtual Environment
+# =========================
 venv/
+.venv/
 
+# =========================
 # Python Cache
+# =========================
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
 # VS Code
+# =========================
 .vscode/
 
-# Environment Variables
-.env
-
-# ChromaDB
-chroma_db/
-
-# FAISS
-*.index
-
+# =========================
 # Jupyter
+# =========================
 .ipynb_checkpoints/
 
+# =========================
 # Logs
+# =========================
 *.log
 
-# Ignore datasets
-# Ignore only large CSV files
+# =========================
+# ChromaDB
+# =========================
+chroma_db/
+
+# =========================
+# FAISS
+# =========================
+*.index
+
+# =========================
+# Large Datasets
+# =========================
 data/patients.csv
 data/conditions.csv
 data/allergies.csv
 
-# Ignore virtual environment
-venv/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# VS Code
-.vscode/
-
 # Keep README inside data folder
 !data/README.md
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+# Generated Vector Database
+vector_db/
+
+# Archive Files
+evaluation.zip
+planner.zip
