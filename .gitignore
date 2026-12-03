@@ -1,8 +1,9 @@
 # =========================
-# Virtual Environment
+# Virtual Environments
 # =========================
 venv/
 .venv/
+eval_venv/
 
 # =========================
 # Python Cache
@@ -54,13 +55,18 @@ data/allergies.csv
 !data/README.md
 
 # =========================
+# Generated Vector Database
+# =========================
+vector_db/
+
+# =========================
+# Archive Files
+# =========================
+evaluation.zip
+planner.zip
+
+# =========================
 # OS Generated Files
 # =========================
 .DS_Store
 Thumbs.db
-# Generated Vector Database
-vector_db/
-
-# Archive Files
-evaluation.zip
-planner.zip

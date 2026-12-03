@@ -1,0 +1,50 @@
+{
+  "agents": {
+    "PatientAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 6.0
+    },
+    "ConditionAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 9.36
+    },
+    "AllergyAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 3.57
+    },
+    "MedicationAgent": {
+      "tested": 100,
+      "coverage_pct": 100.0,
+      "mean_items": 3.74
+    },
+    "CardiologyAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 5.0
+    },
+    "RadiologyAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 2.0
+    },
+    "ObservationAgent": {
+      "tested": 142,
+      "coverage_pct": 100.0,
+      "mean_items": 3.0
+    }
+  },
+  "wordpiece_tok": {
+    "n": 142,
+    "raw_mean": 254.89,
+    "raw_sd": 52.48,
+    "cons_mean": 199.02,
+    "cons_sd": 40.62,
+    "cr_wp_mean": 21.8,
+    "cr_wp_sd": 3.91,
+    "paired_t_p": 7.005568828042608e-82,
+    "wilcoxon_p": 4.695184064412297e-25
+  }
+}

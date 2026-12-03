@@ -1,0 +1,8 @@
+{
+  "med_patients_tested": 100,
+  "contradictions_tested": 91,
+  "contradictions_detected": 91,
+  "contradiction_recall_pct": 100.0,
+  "temporal_records_tested": 100,
+  "temporal_preserved_pct": 100.0
+}

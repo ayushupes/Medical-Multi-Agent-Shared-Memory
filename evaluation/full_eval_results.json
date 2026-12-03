@@ -1,0 +1,173 @@
+{
+  "n_patients": 200,
+  "elapsed_sec": 80.72,
+  "t_raw": {
+    "mean": 184.135,
+    "sd": 53.20583690162208,
+    "median": 175.0,
+    "q25": 148.0,
+    "q75": 212.0,
+    "min": 67.0,
+    "max": 383.0,
+    "ci95": 7.418935941647079
+  },
+  "t_cons": {
+    "mean": 97.09,
+    "sd": 25.93404661577801,
+    "median": 88.0,
+    "q25": 79.0,
+    "q75": 113.0,
+    "min": 57.0,
+    "max": 191.0,
+    "ci95": 3.616201562732688
+  },
+  "cr": {
+    "mean": 45.68327677486504,
+    "sd": 11.158049261763788,
+    "median": 47.28357821672991,
+    "q25": 38.22192513368984,
+    "q75": 52.39336208962378,
+    "min": 10.483870967741938,
+    "max": 74.07407407407408,
+    "ci95": 1.5558603628363241
+  },
+  "n_dup_raw": {
+    "mean": 5.065,
+    "sd": 1.0078959625659705,
+    "median": 5.0,
+    "q25": 5.0,
+    "q75": 5.0,
+    "min": 2.0,
+    "max": 14.0,
+    "ci95": 0.14053938472855204
+  },
+  "der": {
+    "mean": 100.0,
+    "sd": 0.0,
+    "median": 100.0,
+    "q25": 100.0,
+    "q75": 100.0,
+    "min": 100.0,
+    "max": 100.0,
+    "ci95": 0.0
+  },
+  "s_ret": {
+    "mean": 0.8778526806501392,
+    "sd": 0.064865855426752,
+    "median": 0.889728276022246,
+    "q25": 0.8597430395482359,
+    "q75": 0.9145105006413312,
+    "min": 0.548794315741193,
+    "max": 0.9907424981182638,
+    "ci95": 0.009044790087618042
+  },
+  "e_idx": {
+    "mean": 0.396244695060079,
+    "sd": 0.08254258519132786,
+    "median": 0.41312260069398726,
+    "q25": 0.344194033540149,
+    "q75": 0.45688137236992976,
+    "min": 0.10279650789864395,
+    "max": 0.6066190339044975,
+    "ci95": 0.01150960472860711
+  },
+  "fact_recall": {
+    "mean": 62.39304812969602,
+    "sd": 21.888685156196836,
+    "median": 60.0,
+    "q25": 45.45454545454545,
+    "q75": 76.47058823529412,
+    "min": 16.0,
+    "max": 100.0,
+    "ci95": 3.0521228962334925
+  },
+  "paired_t_p": 1.835942071564958e-76,
+  "wilcoxon_p": 1.4307556467947464e-34,
+  "fact_breakdown": {
+    "cond_recall_pct": 49.81,
+    "alg_recall_with_bypass_pct": 100.0,
+    "alg_recall_no_bypass_pct": 41.55,
+    "med_recall_pct": 0.0
+  },
+  "ablations": {
+    "complete": {
+      "cr": 45.68,
+      "der": 100.0,
+      "s_ret": 0.878,
+      "fact_recall": 62.39
+    },
+    "no_norm": {
+      "cr": 42.7,
+      "der": 100.0,
+      "s_ret": 0.888,
+      "fact_recall": 63.01
+    },
+    "no_dedup": {
+      "cr": 30.61,
+      "der": 34.09,
+      "s_ret": 0.915,
+      "fact_recall": 62.39
+    },
+    "no_sem_filter": {
+      "cr": 26.3,
+      "der": 100.0,
+      "s_ret": 0.908,
+      "fact_recall": 100.0
+    },
+    "no_ltm": {
+      "cr": 45.68,
+      "der": 100.0,
+      "s_ret": 0.878,
+      "fact_recall": 62.39
+    },
+    "no_kg": {
+      "cr": 46.22,
+      "der": 100.0,
+      "s_ret": 0.879,
+      "fact_recall": 62.39
+    }
+  },
+  "semantic_dup_bench": {
+    "total_injected": 83,
+    "der_sem_exact_pct": 0.0,
+    "der_sem_concept_pct": 100.0,
+    "contradictions_tested": 0,
+    "contradiction_recall_pct": 0.0
+  },
+  "router_fallback_f1_pct": 94.39,
+  "failure_examples": {
+    "retained_dup": [],
+    "missed_sem_dup": [
+      [
+        "Asthma",
+        "Bronchial asthma"
+      ],
+      [
+        "Asthma",
+        "Reactive airway disease"
+      ],
+      [
+        "Acute bronchitis",
+        "Bronchial inflammation, acute"
+      ]
+    ],
+    "removed_context": [
+      {
+        "pid": "da454f92-9e90-43f8-9514-550fbaa6de3d",
+        "query": "Acute chest pain and dyspnea evaluation",
+        "dropped": "fever"
+      },
+      {
+        "pid": "29581d13-2687-402f-9c4c-06141a319e61",
+        "query": "Uncontrolled hypertension with renal follow-up",
+        "dropped": "loss of taste"
+      },
+      {
+        "pid": "af51fb48-22f9-4ffb-a843-8b840afc6976",
+        "query": "Type 2 diabetes longitudinal medication and allergy review",
+        "dropped": "joint pain"
+      }
+    ],
+    "contradiction": []
+  }
+}
